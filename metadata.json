@@ -1,0 +1,6 @@
+{
+  "name": "Desi Play",
+  "description": "Vibrant Indian village-themed mobile game hub featuring classic folk games like Raja-Mantri-Chor-Sipahi, Bagh-Chal, Kanche, and Gilli-Danda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

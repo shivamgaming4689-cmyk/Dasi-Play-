@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Desi Play</string>
+    <string name="header_subtitle">गांव का खेल मेला</string>
+    <string name="coins_badge_label">%1$d Coins</string>
+    <string name="coins_badge_cd">Your coin balance: %1$d Coins</string>
+    <string name="logo_cd">Desi Play emblem</string>
+    <string name="arena_banner_title">Village Game Arena</string>
+    <string name="arena_banner_subtitle">Pick a classic folk game and jump right in!</string>
+    <string name="arena_live_pill">2 Live</string>
+
+    <string name="game_raja_mantri_title">Raja-Mantri-Chor-Sipahi</string>
+    <string name="game_raja_mantri_tagline">Royal chit bluffing</string>
+    <string name="game_raja_mantri_cd">Illustration for Raja-Mantri-Chor-Sipahi game</string>
+
+    <string name="game_bagh_chal_title">Bagh-Chal (बाघ-बकरी)</string>
+    <string name="game_bagh_chal_tagline">Tigers vs Goats strategy</string>
+    <string name="game_bagh_chal_cd">Illustration for Bagh-Chal game</string>
+
+    <string name="game_kanche_title">Kanche (कंचे)</string>
+    <string name="game_kanche_tagline">Classic glass marbles</string>
+    <string name="game_kanche_cd">Illustration for Kanche marbles game</string>
+
+    <string name="game_gilli_danda_title">Gilli-Danda (गिल्ली-डंडा)</string>
+    <string name="game_gilli_danda_tagline">Courtyard wooden bat &amp; peg</string>
+    <string name="game_gilli_danda_cd">Illustration for Gilli-Danda game</string>
+
+    <string name="action_play_now">Play Now</string>
+    <string name="badge_coming_soon">Coming Soon</string>
+
+    <string name="dialog_game_loading_title">Game Loading...</string>
+    <string name="dialog_game_loading_message">Setting up %1$s in the village courtyard!</string>
+    <string name="dialog_game_loading_dismiss">Back to Hub</string>
+
+    <string name="coming_soon_snackbar">%1$s is coming soon to Desi Play!</string>
+
+    <string name="coins_dialog_title">Village Coin Pouch</string>
+    <string name="coins_dialog_message">You have %1$d Coins ready for matches in Desi Play. Win rounds in Raja-Mantri-Chor-Sipahi and Bagh-Chal to grow your treasure!</string>
+    <string name="coins_dialog_ok">Awesome!</string>
+
+    <string name="footer_caption">Handcrafted Indian folk games • More arriving soon</string>
+
+    <!-- Raja-Mantri-Chor-Sipahi Game Strings -->
+    <string name="rmcs_back_to_home">Back to Home</string>
+    <string name="rmcs_round_label">Round %1$d</string>
+    <string name="rmcs_pick_chit_heading">Pick Your Folded Chit!</string>
+    <string name="rmcs_pick_chit_subtitle">Tap one of the 4 paper chits (पर्ची) to reveal your secret royal role.</string>
+    <string name="rmcs_chit_label">Chit %1$d</string>
+    <string name="rmcs_chit_hint">Tap to open</string>
+    <string name="rmcs_chit_cd">Folded paper chit %1$d</string>
+
+    <string name="rmcs_your_role_prefix">Your Role</string>
+    <string name="rmcs_role_raja">Raja</string>
+    <string name="rmcs_role_raja_hi">राजा</string>
+    <string name="rmcs_role_raja_desc">The Royal King — command your Mantri to catch the Chor!</string>
+
+    <string name="rmcs_role_mantri">Mantri</string>
+    <string name="rmcs_role_mantri_hi">मंत्री</string>
+    <string name="rmcs_role_mantri_desc">The Wise Minister — spot the sneaky Chor to win 100 Coins!</string>
+
+    <string name="rmcs_role_chor">Chor</string>
+    <string name="rmcs_role_chor_hi">चोर</string>
+    <string name="rmcs_role_chor_desc">The Clever Thief — keep a straight face and fool the Mantri!</string>
+
+    <string name="rmcs_role_sipahi">Sipahi</string>
+    <string name="rmcs_role_sipahi_hi">सिपाही</string>
+    <string name="rmcs_role_sipahi_desc">The Loyal Guard — stand watch beside the royal throne!</string>
+
+    <string name="rmcs_mantri_prompt_title">You are the Mantri! Who is the Chor?</string>
+    <string name="rmcs_mantri_prompt_subtitle">Tap one of the 3 village bots below to accuse the Chor for +100 Coins.</string>
+    <string name="rmcs_bot_mantri_thinking">%1$s is the Mantri and is looking for the Chor…</string>
+    <string name="rmcs_court_players_title">Village Court Players</string>
+    <string name="rmcs_tap_to_accuse">Tap to guess Chor</string>
+    <string name="rmcs_hidden_role">Secret Chit</string>
+    <string name="rmcs_raja_revealed_tag">Raja (Revealed)</string>
+    <string name="rmcs_bot_mantri_tag">Mantri (Guessing…)</string>
+
+    <string name="rmcs_result_mantri_win_title">Shabaash! Chor Caught! +100 Coins</string>
+    <string name="rmcs_result_mantri_win_msg">Brilliant deduction! %1$s was indeed the Chor. 100 Coins added to your balance!</string>
+    <string name="rmcs_result_mantri_lose_title">Oops! Wrong Guess!</string>
+    <string name="rmcs_result_mantri_lose_msg">You guessed %1$s (%2$s), while %3$s was the sneaky Chor!</string>
+    <string name="rmcs_result_bot_caught_chor_title">%1$s Caught the Chor!</string>
+    <string name="rmcs_result_bot_caught_chor_msg">Mantri %1$s spotted %2$s as the Chor in this round.</string>
+    <string name="rmcs_result_bot_missed_chor_title">The Chor Escaped!</string>
+    <string name="rmcs_result_bot_missed_chor_msg">Mantri %1$s guessed %2$s, so %3$s got away cleanly!</string>
+    <string name="rmcs_you_label">You</string>
+    <string name="rmcs_coins_earned_badge">+%1$d Coins!</string>
+    <string name="rmcs_play_next_round">Shuffle New Chits</string>
+
+    <!-- Mode Selection Strings -->
+    <string name="mode_select_heading">Choose Your Arena</string>
+    <string name="mode_select_subtitle">Play solo against village bots or pass the phone with 4 friends!</string>
+    <string name="mode_bots_title">Play vs Bots</string>
+    <string name="mode_bots_hindi">(कंप्यूटर के साथ)</string>
+    <string name="mode_bots_desc">Challenge Chintu, Munni &amp; Babloo • Win +100 Coins as Mantri</string>
+    <string name="mode_bots_badge">Solo • Win Coins</string>
+    <string name="mode_friends_title">4 Friends Pass &amp; Play</string>
+    <string name="mode_friends_hindi">(4 दोस्तों के साथ)</string>
+    <string name="mode_friends_desc">Secret paper chits, center-table guess &amp; 5-round scoreboard</string>
+    <string name="mode_friends_badge">4 Players • Offline</string>
+
+    <!-- 4 Friends Pass & Play Strings -->
+    <string name="pnp_title">4 Friends Pass &amp; Play</string>
+    <string name="pnp_round_progress">Round %1$d / %2$d</string>
+    <string name="pnp_setup_heading">Enter Friends\' Names</string>
+    <string name="pnp_setup_subtitle">Gather 4 friends in a circle! Match lasts 5 royal rounds.</string>
+    <string name="pnp_player_label">Friend %1$d Name</string>
+    <string name="pnp_start_match">Start Match</string>
+
+    <string name="pnp_pass_phone_to">Pass the phone to %1$s</string>
+    <string name="pnp_secret_pick_hint">No peeking! Tap any available folded chit to see your secret role.</string>
+    <string name="pnp_picked_by">Picked by %1$s</string>
+    <string name="pnp_secret_role_for">%1$s\'s Secret Role</string>
+    <string name="pnp_role_points_pill">%1$d Points</string>
+    <string name="pnp_hide_and_pass">Hide &amp; Pass Phone</string>
+    <string name="pnp_hide_and_start_guess">Hide &amp; Open Center Table</string>
+
+    <string name="pnp_mantri_tap_chor">%1$s, tap on the Chor!</string>
+    <string name="pnp_center_table_hint">Raja &amp; Mantri are revealed. Tap one of the \'?\' players to catch the Chor!</string>
+    <string name="pnp_hidden_question">?</string>
+    <string name="pnp_tap_suspect">Tap to Guess</string>
+    <string name="pnp_revealed_label">Revealed</string>
+
+    <string name="pnp_round_mantri_win_title">Shabaash %1$s! Chor Caught!</string>
+    <string name="pnp_round_mantri_win_msg">%1$s caught %2$s (Chor) and earned +800 points!</string>
+    <string name="pnp_round_mantri_lose_title">Oops! %1$s Picked Wrong!</string>
+    <string name="pnp_round_mantri_lose_msg">%1$s guessed %2$s (Sipahi) — sneaky %3$s (Chor) stole +800 points!</string>
+
+    <string name="pnp_scoreboard_title">Scoreboard</string>
+    <string name="pnp_pts_suffix">%1$d pts</string>
+    <string name="pnp_delta_pts">+%1$d</string>
+    <string name="pnp_next_round_btn">Start Round %1$d of %2$d</string>
+    <string name="pnp_declare_winner_btn">Declare Final Winner</string>
+
+    <string name="pnp_winner_heading">Royal Champion!</string>
+    <string name="pnp_tie_heading">Royal Tie!</string>
+    <string name="pnp_winner_subtitle">After 5 thrilling rounds, %1$s wins with %2$d points!</string>
+    <string name="pnp_tie_subtitle">After 5 thrilling rounds, %1$s tied for 1st with %2$d points!</string>
+    <string name="pnp_final_standings">Final 5-Round Standings</string>
+    <string name="pnp_play_again">Play Again (5 Rounds)</string>
+    <string name="pnp_change_names">Change Names</string>
+</resources>
