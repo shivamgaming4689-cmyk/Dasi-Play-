@@ -38,7 +38,10 @@ enum class AppScreen {
     HUB,
     RAJA_MANTRI_MODE_SELECT,
     RAJA_MANTRI_BOTS,
-    RAJA_MANTRI_PASS_AND_PLAY
+    RAJA_MANTRI_PASS_AND_PLAY,
+    BAGH_BAKRI,
+    KANCHE,
+    GILLI_DANDA
 }
 
 data class DesiPlayUiState(
@@ -67,6 +70,36 @@ class DesiPlayViewModel : ViewModel() {
             _uiState.update { current ->
                 current.copy(
                     currentScreen = AppScreen.RAJA_MANTRI_MODE_SELECT,
+                    loadingGame = null,
+                    lastTappedGameId = game.id,
+                    clickPulseNonce = current.clickPulseNonce + 1
+                )
+            }
+        } else if (game.id == GAME_ID_BAGH_CHAL) {
+            botTurnJob?.cancel()
+            _uiState.update { current ->
+                current.copy(
+                    currentScreen = AppScreen.BAGH_BAKRI,
+                    loadingGame = null,
+                    lastTappedGameId = game.id,
+                    clickPulseNonce = current.clickPulseNonce + 1
+                )
+            }
+        } else if (game.id == GAME_ID_KANCHE) {
+            botTurnJob?.cancel()
+            _uiState.update { current ->
+                current.copy(
+                    currentScreen = AppScreen.KANCHE,
+                    loadingGame = null,
+                    lastTappedGameId = game.id,
+                    clickPulseNonce = current.clickPulseNonce + 1
+                )
+            }
+        } else if (game.id == GAME_ID_GILLI_DANDA) {
+            botTurnJob?.cancel()
+            _uiState.update { current ->
+                current.copy(
+                    currentScreen = AppScreen.GILLI_DANDA,
                     loadingGame = null,
                     lastTappedGameId = game.id,
                     clickPulseNonce = current.clickPulseNonce + 1
@@ -457,6 +490,9 @@ class DesiPlayViewModel : ViewModel() {
 
     companion object {
         const val GAME_ID_RAJA_MANTRI = "raja_mantri"
+        const val GAME_ID_BAGH_CHAL = "bagh_chal"
+        const val GAME_ID_KANCHE = "kanche"
+        const val GAME_ID_GILLI_DANDA = "gilli_danda"
         const val MANTRI_REWARD_COINS = 100
     }
 }
@@ -489,12 +525,12 @@ private fun defaultVillageGames(): List<VillageGame> = listOf(
         )
     ),
     VillageGame(
-        id = "kanche",
+        id = DesiPlayViewModel.GAME_ID_KANCHE,
         titleRes = R.string.game_kanche_title,
         taglineRes = R.string.game_kanche_tagline,
         imageContentDescriptionRes = R.string.game_kanche_cd,
         artworkRes = R.drawable.img_kanche_1796402835879,
-        status = GameStatus.ComingSoon,
+        status = GameStatus.Playable,
         palette = GameCardPalette(
             gradientStart = KancheCobaltStart,
             gradientEnd = KancheCobaltEnd,
@@ -502,12 +538,12 @@ private fun defaultVillageGames(): List<VillageGame> = listOf(
         )
     ),
     VillageGame(
-        id = "gilli_danda",
+        id = DesiPlayViewModel.GAME_ID_GILLI_DANDA,
         titleRes = R.string.game_gilli_danda_title,
         taglineRes = R.string.game_gilli_danda_tagline,
         imageContentDescriptionRes = R.string.game_gilli_danda_cd,
         artworkRes = R.drawable.img_gilli_danda_1796402848468,
-        status = GameStatus.ComingSoon,
+        status = GameStatus.Playable,
         palette = GameCardPalette(
             gradientStart = GilliTerracottaStart,
             gradientEnd = GilliTerracottaEnd,

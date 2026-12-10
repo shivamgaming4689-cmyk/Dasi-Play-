@@ -16,6 +16,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.games.baghbakri.BaghBakriScreen
+import com.example.games.gillidanda.GilliDandaScreen
+import com.example.games.kanche.KancheScreen
 import com.example.ui.screens.DesiPlayHubScreen
 import com.example.ui.screens.PassAndPlayScreen
 import com.example.ui.screens.RajaMantriGameScreen
@@ -95,6 +98,18 @@ private fun DesiPlayApp(
                     onChangeNames = viewModel::onPassAndPlayChangeNames,
                     onBackToHome = viewModel::onBackToHome
                 )
+            }
+
+            AppScreen.BAGH_BAKRI -> {
+                BaghBakriScreen(onBackToHome = viewModel::onBackToHome)
+            }
+
+            AppScreen.KANCHE -> {
+                KancheScreen(onBackToHome = viewModel::onBackToHome)
+            }
+
+            AppScreen.GILLI_DANDA -> {
+                GilliDandaScreen(onBackToHome = viewModel::onBackToHome)
             }
         }
     }
